@@ -17,7 +17,7 @@ export interface HeroSlide {
   styleUrl: './home.component.css'
 })
 export class HeroComponent implements OnDestroy {
-  readonly whatsappUrl = 'https://chat.whatsapp.com';
+  readonly whatsappUrl = 'https://chat.whatsapp.com/GfTyGCyWm4jLvKPt2QcFyO';
   readonly intervalMs = 6500;
 
   readonly slides: HeroSlide[] = [
